@@ -1,9 +1,7 @@
-Welcome to the COMP3607_Jeopardy_ProjectTest wiki!
 
+Group 4 Satyam Mahadeo
 
-Welcome to the COMP3607_Jeopardy_Project wiki!
-
-Group 4 Cidney-Leigh Wilson Bellamy, Satyam Mahadeo, Isaiah Rambhajan
+This simulates the Jeopardy Game in Java
 
 Design Patterns Used:
 
@@ -13,4 +11,15 @@ The Command Pattern (Behavioral Pattern) was chosen since it encapsulates reques
 
 The Strategy Pattern (Behavioral Pattern) was used since one object's behavior needed to be altered at runtime by sub-objects (or its subclasses). It also adhered to the SOLID principles namely Open/Closed Principle and Single Responsibility Principle. Strategy Pattern: Used FileFormatStrategy interface with CsvFormatStrategy, JsonFormatStrategy and XmlFormatStrategy
 
+Careful attention was paid to adhere to SOLID principles when deciding and utilizing the design patterns.
+
+Implementation details are listed in the README file under the code section.
+
+
+
+AI was utilized to understand how to load data from the different file types : csv, xml and json. On typing code into VSCode, the predictive text feature (IntelliSense) automatically generated code snippets, some of which were kept, altered or not used altogether. 
+
+
+
 Class Diagram [COMP 3607 Project.drawio-1.pdf](https://github.com/user-attachments/files/23731603/COMP.3607.Project.drawio-1.pdf)
+
