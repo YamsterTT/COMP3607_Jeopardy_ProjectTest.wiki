@@ -1,5 +1,5 @@
 
-Group 4 Satyam Mahadeo
+
 
 This simulates the Jeopardy Game in Java
 
